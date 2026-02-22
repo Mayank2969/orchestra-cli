@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+
+# Orchestra runtime state
+.orchestra/
+
+# Lock files (using pnpm)
+package-lock.json
+yarn.lock
+
+# Claude local settings (may contain secrets)
+.claude/settings.local.json
